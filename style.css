@@ -1,0 +1,235 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* الخلفية */
+body {
+  height: 100vh;
+  background: radial-gradient(circle at top, #2b3138, #14171c);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-family: 'Cairo', sans-serif;
+}
+
+
+/* شكل الغلاف */
+.book-cover {
+  width: 420px;
+  height: 600px;
+
+  background: linear-gradient(145deg, #2f343b, #1c2026);
+
+  border: 4px solid #d4a017;
+  border-radius: 22px;
+
+  box-shadow:
+    0 0 40px rgba(0,0,0,0.7),
+    inset 0 0 40px rgba(0,0,0,0.6);
+
+  color: white;
+  text-align: center;
+
+  padding: 40px 20px;
+
+  cursor: pointer;
+
+  transition: transform .3s;
+}
+
+/* حركة خفيفة عند المرور */
+.book-cover:hover {
+  transform: scale(1.03);
+}
+
+
+/* نصوص ذهبية */
+.top-text,
+.name,
+.class {
+  color: #f7d774;
+
+  text-shadow:
+    0 0 5px #f7d774,
+    0 0 12px rgba(255, 200, 0, 0.6);
+}
+
+.top-text {
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+
+/* graduate بخط مزخرف */
+.graduate {
+  font-family: 'Great Vibes', cursive;
+  font-size: 60px;
+  color: #ffcc33;
+
+  text-shadow:
+    0 0 8px #ffcc33,
+    0 0 20px #ffcc33,
+    0 0 40px rgba(255, 200, 0, 0.9);
+
+  margin-bottom: 40px;
+}
+
+
+/* القبعة */
+.icon {
+  font-size: 100px;
+  margin: 40px 0;
+
+  filter: drop-shadow(0 0 12px gold);
+}
+
+
+/* الاسم */
+.name {
+  font-size: 28px;
+  margin-top: 30px;
+}
+
+
+/* الدفعة */
+.class {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+
+/* جملة اضغط */
+.hint {
+  margin-top: 25px;
+
+  font-size: 12px;
+  color: #ffd700;
+
+  text-shadow:
+    0 0 10px #ffd700,
+    0 0 25px #ffd700,
+    0 0 40px gold;
+
+  animation: pulse 1.9s infinite;
+}
+
+
+/* حركة النبض */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+  100% { transform: scale(1); }
+}
+
+/* 3D book container */
+.book {
+  width: 420px;
+  height: 600px;
+  position: relative;
+  perspective: 2000px;
+}
+
+
+/* الغلاف */
+.book-cover {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  backface-visibility: hidden;
+  transform-origin: left;
+
+  transition: transform 1s ease;
+  z-index: 2;
+}
+
+
+/* عند الفتح */
+.book.open .book-cover {
+  transform: rotateY(-160deg);
+}
+
+
+/* الصفحة الداخلية */
+.inside {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  background: #f5f1e6;
+  border-radius: 20px;
+
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  box-shadow: inset 0 0 20px rgba(0,0,0,.2);
+}
+
+
+/* الفورم */
+.form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+input, textarea {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+
+/* زر */
+button {
+  padding: 12px;
+  background: gold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: .2s;
+}
+
+button:hover {
+  transform: scale(1.07);
+}
+
+button {
+  padding: 12px;
+  background: gold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+
+  transition: .25s;
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 15px gold;
+}
+
+button:active {
+  transform: scale(.95);
+}

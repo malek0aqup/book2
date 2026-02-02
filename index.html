@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>دفتر التخرج</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="book" id="book">
+
+    <!-- الغلاف -->
+    <div class="book-cover">
+
+      <h3 class="top-text">SPECIAL WISHES FOR THE</h3>
+      <h1 class="graduate">graduate</h1>
+      <div class="icon">🎓</div>
+      <h2 class="name">Malek Amer</h2>
+      <p class="class">Class of 2026</p>
+
+      <p class="hint">⭐ اضغط لفتح الدفتر ⭐</p>
+
+    </div>
+
+
+    <!-- الصفحة الداخلية -->
+    <div class="inside">
+
+      <h2> Write to me  💛</h2>
+
+      <form class="form" id="form">
+
+       <input type="text" name="name" placeholder="اسمك" required>
+<textarea name="message" placeholder="اكتب مباركتك هنا..." required></textarea>
+
+        <button type="submit">Send ✨</button>
+      </form>
+
+    </div>
+
+  </div>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
